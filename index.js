@@ -36,6 +36,7 @@ app.post("/create-order", async (req, res) => {
 
     res.json({
       success: true,
+      key: process.env.KEY_ID, // ✅ Send key to Flutter, not hardcoded in app
       order: {
         id: order.id,
         amount: order.amount,
